@@ -1,9 +1,15 @@
 ---
-title: "毎週火曜のリリースをやめて GitHub Flow へ - リードタイムの中央値 6.8 日 → 1.8 日、必須チェックと「ジョブを飛ばす」の両立"
-emoji: "🚀"
-type: "tech"
-topics: ["GitHubActions", "Git", "CI", "AWS", "DevOps"]
-published: false
+title: 毎週火曜のリリースをやめて GitHub Flow へ - リードタイムの中央値 6.8 日 → 1.8 日、必須チェックと「ジョブを飛ばす」の両立
+emoji: 🚀
+type: tech
+topics:
+  - GitHubActions
+  - Git
+  - CI
+  - AWS
+  - DevOps
+published: true
+url: https://qiita.com/zucky-quest/items/5e7feeab2ac68cb75f27
 ---
 ## TL;DR
 

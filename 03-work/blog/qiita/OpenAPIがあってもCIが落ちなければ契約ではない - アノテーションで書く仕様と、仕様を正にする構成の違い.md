@@ -1,9 +1,15 @@
 ---
-title: "OpenAPI があっても、CI が落ちなければ契約ではない - アノテーションで書く仕様と、仕様を正にする構成の違い"
-emoji: "📜"
-type: "tech"
-topics: ["OpenAPI", "Go", "CI", "API", "テスト"]
-published: false
+title: OpenAPI があっても、CI が落ちなければ契約ではない - アノテーションで書く仕様と、仕様を正にする構成の違い
+emoji: 📜
+type: tech
+topics:
+  - OpenAPI
+  - Go
+  - CI
+  - API
+  - テスト
+published: true
+url: https://qiita.com/zucky-quest/items/504e7234d939eae9dd15
 ---
 ## TL;DR
 
