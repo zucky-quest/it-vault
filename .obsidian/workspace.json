@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -280,12 +280,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3bcfab21a99328e5",
+  "active": "3ec792ac324692b5",
   "lastOpenFiles": [
+    "02-projects/job-change/job-change-criteria.md",
     "02-projects/job-change/companies/Pola.md",
     "02-projects/job-change/companies/0-index.md",
     "02-projects/job-change/0-index.md",
-    "02-projects/job-change/job-change-criteria.md",
     "03-work/blog/qiita/毎週火曜のリリースをやめてGitHub Flowへ - リードタイムの中央値6.8日から1.8日、必須チェックとジョブを飛ばすの両立.md",
     "03-work/blog/qiita/OpenAPIがあってもCIが落ちなければ契約ではない - アノテーションで書く仕様と、仕様を正にする構成の違い.md",
     "03-work/blog/0-index.md",
