@@ -1,9 +1,15 @@
 ---
-title: "スクラムイベントの準備を AI エージェントのスキルに任せた - 事実と問いまでを出し、決めるのはチーム"
-emoji: "🗂️"
-type: "tech"
-topics: ["スクラム", "AIエージェント", "ClaudeCode", "アジャイル", "Jira"]
-published: false
+title: スクラムイベントの準備を AI エージェントのスキルに任せた - 事実と問いまでを出し、決めるのはチーム
+emoji: 🗂️
+type: tech
+topics:
+  - スクラム
+  - AIエージェント
+  - ClaudeCode
+  - アジャイル
+  - Jira
+published: true
+url: https://qiita.com/zucky-quest/items/a176a0a8c30e9a11201f
 ---
 ## TL;DR
 
