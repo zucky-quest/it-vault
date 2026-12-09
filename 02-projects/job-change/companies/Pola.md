@@ -2,4 +2,5 @@
 - Notion 
 - GitHub
 - ベンダー依存あり
+- redShift
 - 
