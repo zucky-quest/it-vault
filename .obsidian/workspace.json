@@ -106,20 +106,6 @@
             }
           },
           {
-            "id": "d0b7412d237f2685",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:/Users/h.suzuki/Downloads/SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける"
-            }
-          },
-          {
             "id": "202f263d331d7c80",
             "type": "leaf",
             "state": {
@@ -322,10 +308,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "202f263d331d7c80",
+  "active": "d22bb102f966e26e",
   "lastOpenFiles": [
-    "02-projects/job-change/job-change-criteria.md",
+    "file:/Users/h.suzuki/Downloads/OpenAPIがあってもCIが落ちなければ契約ではない - アノテーションで書く仕様と、仕様を正にする構成の違い (1).md",
     "02-projects/job-change/companies/パーソルイノベーション株式会社.md",
+    "02-projects/job-change/job-change-criteria.md",
     "02-projects/job-change/無題のファイル.md",
     "02-projects/job-change/companies/0-index.md",
     "02-projects/job-change/0-index.md",
@@ -350,7 +337,6 @@
     "02-projects/job-change/companies/無題のファイル.md",
     "03-work/blog/qiita/OpenAPIを正本にして、Apidog・Go・TypeScriptを「生成とCI」で同期する.md",
     "02-projects/job-change/companies/株式会社ドリーム・アーツ.md",
-    "03-work/blog/qiita/1案件4セッション - 統合リポのClaude Codeにサブリポを横断レビューさせる.md",
     "03-work/blog/qiita/qiita-articles.base",
     "04-clipping",
     "02-projects/job-change/履歴書_鈴木宏尭_20261007.docx",
