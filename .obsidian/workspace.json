@@ -120,7 +120,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -294,18 +294,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "11c799599d0eb80f",
+  "active": "d22bb102f966e26e",
   "lastOpenFiles": [
+    "02-projects/job-change/interview-notes.md",
     "01-journal/2026/12/12.md",
-    "02-projects/job-change/無題のファイル.md",
     "02-projects/job-change/companies/パーソルイノベーション株式会社.md",
+    "02-projects/job-change/無題のファイル.md",
     "03-work/blog/qiita/スクラムイベントの準備をAIエージェントのスキルに任せた - 事実と問いまでを出し、決めるのはチーム.md",
     "02-projects/job-change/job-change-criteria.md",
     "01-journal/2026/12",
     "file:/Users/h.suzuki/Downloads/OpenAPIがあってもCIが落ちなければ契約ではない - アノテーションで書く仕様と、仕様を正にする構成の違い (1).md",
     "02-projects/job-change/companies/0-index.md",
     "02-projects/job-change/0-index.md",
-    "02-projects/job-change/interview-notes.md",
     "file:/Users/h.suzuki/Downloads/SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける.md",
     "00-index/0-index.md",
     "03-work/blog/qiita/SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける.md",
