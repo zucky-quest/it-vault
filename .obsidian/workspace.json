@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-projects/study-notes/Void vs Next.js + Supabase + Vercel.md",
+                "file": "01-journal/2026/12/12.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Void vs Next.js + Supabase + Vercel"
+              "title": "12"
             }
           }
         ],
@@ -296,8 +296,9 @@
   },
   "active": "d22bb102f966e26e",
   "lastOpenFiles": [
-    "02-projects/study-notes/apidog.md",
+    "01-journal/2026/10/12.md",
     "02-projects/study-notes/Void vs Next.js + Supabase + Vercel.md",
+    "02-projects/study-notes/apidog.md",
     "01-journal/2026/12/12.md",
     "02-projects/job-change/interview-notes.md",
     "02-projects/job-change/companies/パーソルイノベーション株式会社.md",
@@ -323,7 +324,6 @@
     "03-work/blog/qiita/列を足すmigrationはアプリと同じリリースに入れない - デプロイとupの時間差で落ちる仕組みと、同日2回マージの運用.md",
     "03-work/blog/qiita/アプリとFigmaを画面単位で同期する定番は無かった - 層ごとに正を決め、Figma MCPでブランチに画面案を起こす.md",
     "00-index/inbox/0-overview.md",
-    "02-projects/job-change/companies/株式会社High Link.md",
     "03-work/blog/qiita/qiita-articles.base",
     "04-clipping",
     "02-projects/job-change/履歴書_鈴木宏尭_20261007.docx",
