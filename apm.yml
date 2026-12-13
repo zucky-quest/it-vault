@@ -29,6 +29,14 @@ dependencies:
       args:
         - "-y"
         - "@upstash/context7-mcp@latest"
+    - name: google-drive
+      registry: false
+      transport: http
+      url: https://drivemcp.googleapis.com/mcp/v1
+    - name: google-gmail
+      registry: false
+      transport: http
+      url: https://gmailmcp.googleapis.com/mcp/v1
     - name: serena
       registry: false
       transport: stdio
