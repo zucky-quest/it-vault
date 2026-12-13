@@ -19,6 +19,14 @@
         "@upstash/context7-mcp@latest"
       ]
     },
+    "google-drive": {
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
+    },
+    "google-gmail": {
+      "type": "http",
+      "url": "https://gmailmcp.googleapis.com/mcp/v1"
+    },
     "serena": {
       "type": "stdio",
       "command": "uvx",
@@ -38,14 +46,6 @@
         "mcp-obsidian",
         "${OBSIDIAN_VAULT_PATH}"
       ]
-    },
-    "google-drive": {
-      "type": "http",
-      "url": "https://drivemcp.googleapis.com/mcp/v1"
-    },
-    "google-gmail": {
-      "type": "http",
-      "url": "https://gmailmcp.googleapis.com/mcp/v1"
     }
   }
 }

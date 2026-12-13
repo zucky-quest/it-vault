@@ -134,7 +134,7 @@ applyTo: "**"
 
 ## ディレクトリ構成
 
-[dir-structure.md](mdc:00-index/0-design/dir-structure.md)
+[dir-structure.md](../../00-index/0-design/dir-structure.md)
 
 ---
 

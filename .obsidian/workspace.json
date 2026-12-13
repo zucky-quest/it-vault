@@ -312,6 +312,7 @@
   },
   "active": "067e15cb912570ae",
   "lastOpenFiles": [
+    "CLAUDE.md",
     "README.md",
     "01-journal/2026/12/12.md",
     "01-journal/2026/10/12.md",
@@ -338,7 +339,6 @@
     "03-work/blog/qiita/毎週火曜のリリースをやめてGitHub Flowへ - リードタイムの中央値6.8日から1.8日、必須チェックとジョブを飛ばすの両立.md",
     "03-work/blog/qiita/OpenAPIがあってもCIが落ちなければ契約ではない - アノテーションで書く仕様と、仕様を正にする構成の違い.md",
     "02-projects/job-change/companies/KDDI アジャイル開発センター.md",
-    "01-journal/2026/11/25.md",
     "01-journal/2026/11",
     "03-work/blog/qiita/qiita-articles.base",
     "04-clipping",

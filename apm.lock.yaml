@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-13T13:48:04.889299+00:00'
+generated_at: '2026-12-13T13:56:29.280158+00:00'
 apm_version: 0.40.1
 manifest_targets:
 - agent-skills
@@ -8,15 +8,6 @@ manifest_targets:
 - cursor
 dependencies: []
 deployments:
-- kind: project-relative
-  target: claude
-  value: .claude/rules/globals.md
-  runtime: null
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:95d4cc20ea52a5b1e00122612221a5f9bcc4178b6a9c9877101db2d19f82fae7
 - kind: project-relative
   target: claude
   value: .claude/rules/qiita.md
@@ -34,7 +25,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:fe2c7c2d8251071d857396cf498a432d182c2cc472a5574cdb8b4f20f62b8a6e
+  content_hash: sha256:aec922b0876fa9d16bcd40ea3e424b40e9145a0d2e09e34f33960743b9aafdb7
 - kind: project-relative
   target: copilot
   value: .github/instructions/qiita.instructions.md
@@ -52,7 +43,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:02d9705e59b2161ed97f21f6b4380d2a124f457189a6e3e1a7d68d4cbb47463d
+  content_hash: sha256:fac00bbbb6a2262e5e10dc091ddca1d73bb5cd1cffe05b8a8a54685812dd57b8
 - kind: project-relative
   target: cursor
   value: .cursor/rules/qiita.mdc
@@ -303,16 +294,14 @@ mcp_target_servers:
   - obsidian
   - serena
 local_deployed_files:
-- .claude/rules/globals.md
 - .claude/rules/qiita.md
 - .cursor/rules/globals.mdc
 - .cursor/rules/qiita.mdc
 - .github/instructions/globals.instructions.md
 - .github/instructions/qiita.instructions.md
 local_deployed_file_hashes:
-  .claude/rules/globals.md: sha256:95d4cc20ea52a5b1e00122612221a5f9bcc4178b6a9c9877101db2d19f82fae7
   .claude/rules/qiita.md: sha256:f7197e5253fcb225b11d1a7023c534800eb581026abf0cebb6c91239fce3f90e
-  .cursor/rules/globals.mdc: sha256:02d9705e59b2161ed97f21f6b4380d2a124f457189a6e3e1a7d68d4cbb47463d
+  .cursor/rules/globals.mdc: sha256:fac00bbbb6a2262e5e10dc091ddca1d73bb5cd1cffe05b8a8a54685812dd57b8
   .cursor/rules/qiita.mdc: sha256:d6e1ae27eb1d3a2eecba583d88b2a773b4f7314aaa21783b47c2f5cab7b472c4
-  .github/instructions/globals.instructions.md: sha256:fe2c7c2d8251071d857396cf498a432d182c2cc472a5574cdb8b4f20f62b8a6e
+  .github/instructions/globals.instructions.md: sha256:aec922b0876fa9d16bcd40ea3e424b40e9145a0d2e09e34f33960743b9aafdb7
   .github/instructions/qiita.instructions.md: sha256:0ea177a4e0345a845648dde92a24047894533bd591bf4c5edbe49de3a19d0525
