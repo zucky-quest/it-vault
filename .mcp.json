@@ -4,7 +4,7 @@
       "type": "stdio",
       "command": "npx",
       "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "${env:GITHUB_PERSONAL_ACCESS_TOKEN}"
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
       },
       "args": [
         "-y",
@@ -36,8 +36,16 @@
       "args": [
         "-y",
         "mcp-obsidian",
-        "${env:OBSIDIAN_VAULT_PATH}"
+        "${OBSIDIAN_VAULT_PATH}"
       ]
+    },
+    "google-drive": {
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
+    },
+    "google-gmail": {
+      "type": "http",
+      "url": "https://gmailmcp.googleapis.com/mcp/v1"
     }
   }
 }

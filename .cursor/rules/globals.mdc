@@ -1,6 +1,6 @@
 ---
-description: "Global project rules and workflow requirements for the vault"
-globs: "**"
+description: Global project rules and workflow requirements for the vault
+alwaysApply: true
 ---
 
 # Global rules

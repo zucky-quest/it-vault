@@ -1,5 +1,11 @@
-lockfile_version: '1'
-generated_at: '2026-09-29T00:13:33.804973+00:00'
+lockfile_version: '4'
+generated_at: '2026-12-13T13:48:04.889299+00:00'
+apm_version: 0.40.1
+manifest_targets:
+- agent-skills
+- claude
+- copilot
+- cursor
 dependencies: []
 deployments:
 - kind: project-relative
@@ -46,7 +52,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:849642acefcf07adf392d8f8cc2f44cb79272841f5f47b964e62c860f967df96
+  content_hash: sha256:02d9705e59b2161ed97f21f6b4380d2a124f457189a6e3e1a7d68d4cbb47463d
 - kind: project-relative
   target: cursor
   value: .cursor/rules/qiita.mdc
@@ -55,7 +61,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:0d53c62997b5365f637d955df1deb6c0c481e28b79a2c44c78b9363a3da874e6
+  content_hash: sha256:d6e1ae27eb1d3a2eecba583d88b2a773b4f7314aaa21783b47c2f5cab7b472c4
 - kind: uri
   target: mcp
   value: context7
@@ -64,7 +70,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:bec7d980ef6a20e5eb4dd445d5428974233fa31e7d3dc008e8657cb5d9cadccf
 - kind: uri
   target: mcp
   value: github
@@ -73,7 +79,25 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:0634dcc7261174a7056297dc32092e23ba70f08f03e217e8dee5c93505ceab1d
+- kind: uri
+  target: mcp
+  value: google-drive
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:da767f04340affb38dddcd7ef4cd217f2ebc2b96097ae31f25a7fddf64c9f597
+- kind: uri
+  target: mcp
+  value: google-gmail
+  runtime: claude
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0a80f30987cc6a022edd7f9b41ccdca3a385c663b6852e1e03c606f4298d929b
 - kind: uri
   target: mcp
   value: obsidian
@@ -82,7 +106,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:0840bd4a39e3fdcb58c4e8311d0a47bb70975d6fd8f193c3582f897f1ddb0c15
 - kind: uri
   target: mcp
   value: serena
@@ -91,7 +115,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:2a1c46b8fd87b99ad5114042f9d862dcec9f8f5022f6457d94fc61318ec28a36
 - kind: uri
   target: mcp
   value: context7
@@ -100,7 +124,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:bec7d980ef6a20e5eb4dd445d5428974233fa31e7d3dc008e8657cb5d9cadccf
 - kind: uri
   target: mcp
   value: github
@@ -109,7 +133,25 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:0634dcc7261174a7056297dc32092e23ba70f08f03e217e8dee5c93505ceab1d
+- kind: uri
+  target: mcp
+  value: google-drive
+  runtime: copilot
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:da767f04340affb38dddcd7ef4cd217f2ebc2b96097ae31f25a7fddf64c9f597
+- kind: uri
+  target: mcp
+  value: google-gmail
+  runtime: copilot
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0a80f30987cc6a022edd7f9b41ccdca3a385c663b6852e1e03c606f4298d929b
 - kind: uri
   target: mcp
   value: obsidian
@@ -118,7 +160,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:0840bd4a39e3fdcb58c4e8311d0a47bb70975d6fd8f193c3582f897f1ddb0c15
 - kind: uri
   target: mcp
   value: serena
@@ -127,7 +169,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:2a1c46b8fd87b99ad5114042f9d862dcec9f8f5022f6457d94fc61318ec28a36
 - kind: uri
   target: mcp
   value: context7
@@ -136,7 +178,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:bec7d980ef6a20e5eb4dd445d5428974233fa31e7d3dc008e8657cb5d9cadccf
 - kind: uri
   target: mcp
   value: github
@@ -145,7 +187,25 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:4717b594d198a9ed89eea49f1b990e5757006c9fd085cac19ea88979f501eedd
+- kind: uri
+  target: mcp
+  value: google-drive
+  runtime: cursor
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:da767f04340affb38dddcd7ef4cd217f2ebc2b96097ae31f25a7fddf64c9f597
+- kind: uri
+  target: mcp
+  value: google-gmail
+  runtime: cursor
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0a80f30987cc6a022edd7f9b41ccdca3a385c663b6852e1e03c606f4298d929b
 - kind: uri
   target: mcp
   value: obsidian
@@ -154,7 +214,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:0036cfe688d91ae48d141ed08778d11f6932a7b48c2e033b8048a182feba1c35
 - kind: uri
   target: mcp
   value: serena
@@ -163,10 +223,12 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: null
+  content_hash: sha256:2a1c46b8fd87b99ad5114042f9d862dcec9f8f5022f6457d94fc61318ec28a36
 mcp_servers:
 - context7
 - github
+- google-drive
+- google-gmail
 - obsidian
 - serena
 mcp_configs:
@@ -188,6 +250,16 @@ mcp_configs:
     - '@modelcontextprotocol/server-github'
     registry: false
     command: npx
+  google-drive:
+    name: google-drive
+    transport: http
+    registry: false
+    url: https://drivemcp.googleapis.com/mcp/v1
+  google-gmail:
+    name: google-gmail
+    transport: http
+    registry: false
+    url: https://gmailmcp.googleapis.com/mcp/v1
   obsidian:
     name: obsidian
     transport: stdio
@@ -212,16 +284,22 @@ mcp_target_servers:
   claude:
   - context7
   - github
+  - google-drive
+  - google-gmail
   - obsidian
   - serena
   copilot:
   - context7
   - github
+  - google-drive
+  - google-gmail
   - obsidian
   - serena
   cursor:
   - context7
   - github
+  - google-drive
+  - google-gmail
   - obsidian
   - serena
 local_deployed_files:
@@ -234,7 +312,7 @@ local_deployed_files:
 local_deployed_file_hashes:
   .claude/rules/globals.md: sha256:95d4cc20ea52a5b1e00122612221a5f9bcc4178b6a9c9877101db2d19f82fae7
   .claude/rules/qiita.md: sha256:f7197e5253fcb225b11d1a7023c534800eb581026abf0cebb6c91239fce3f90e
-  .cursor/rules/globals.mdc: sha256:849642acefcf07adf392d8f8cc2f44cb79272841f5f47b964e62c860f967df96
-  .cursor/rules/qiita.mdc: sha256:0d53c62997b5365f637d955df1deb6c0c481e28b79a2c44c78b9363a3da874e6
+  .cursor/rules/globals.mdc: sha256:02d9705e59b2161ed97f21f6b4380d2a124f457189a6e3e1a7d68d4cbb47463d
+  .cursor/rules/qiita.mdc: sha256:d6e1ae27eb1d3a2eecba583d88b2a773b4f7314aaa21783b47c2f5cab7b472c4
   .github/instructions/globals.instructions.md: sha256:fe2c7c2d8251071d857396cf498a432d182c2cc472a5574cdb8b4f20f62b8a6e
   .github/instructions/qiita.instructions.md: sha256:0ea177a4e0345a845648dde92a24047894533bd591bf4c5edbe49de3a19d0525

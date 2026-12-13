@@ -38,6 +38,14 @@
         "mcp-obsidian",
         "${env:OBSIDIAN_VAULT_PATH}"
       ]
+    },
+    "google-drive": {
+      "type": "http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
+    },
+    "google-gmail": {
+      "type": "http",
+      "url": "https://gmailmcp.googleapis.com/mcp/v1"
     }
   }
 }

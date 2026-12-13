@@ -1,6 +1,6 @@
 ---
-description: "Formatting and quality rules for Qiita article notes"
-globs: "article/qiita/*.md"
+description: Formatting and quality rules for Qiita article notes
+globs: article/qiita/*.md
 ---
 
 # Qiita 用技術記事の基本ルール
