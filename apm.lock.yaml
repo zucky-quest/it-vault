@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-13T13:56:29.280158+00:00'
+generated_at: '2026-12-13T13:57:47.757213+00:00'
 apm_version: 0.40.1
 manifest_targets:
 - agent-skills
@@ -91,24 +91,6 @@ deployments:
   content_hash: sha256:0a80f30987cc6a022edd7f9b41ccdca3a385c663b6852e1e03c606f4298d929b
 - kind: uri
   target: mcp
-  value: obsidian
-  runtime: claude
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:0840bd4a39e3fdcb58c4e8311d0a47bb70975d6fd8f193c3582f897f1ddb0c15
-- kind: uri
-  target: mcp
-  value: serena
-  runtime: claude
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:2a1c46b8fd87b99ad5114042f9d862dcec9f8f5022f6457d94fc61318ec28a36
-- kind: uri
-  target: mcp
   value: context7
   runtime: copilot
   scope: project
@@ -145,24 +127,6 @@ deployments:
   content_hash: sha256:0a80f30987cc6a022edd7f9b41ccdca3a385c663b6852e1e03c606f4298d929b
 - kind: uri
   target: mcp
-  value: obsidian
-  runtime: copilot
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:0840bd4a39e3fdcb58c4e8311d0a47bb70975d6fd8f193c3582f897f1ddb0c15
-- kind: uri
-  target: mcp
-  value: serena
-  runtime: copilot
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:2a1c46b8fd87b99ad5114042f9d862dcec9f8f5022f6457d94fc61318ec28a36
-- kind: uri
-  target: mcp
   value: context7
   runtime: cursor
   scope: project
@@ -197,31 +161,11 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:0a80f30987cc6a022edd7f9b41ccdca3a385c663b6852e1e03c606f4298d929b
-- kind: uri
-  target: mcp
-  value: obsidian
-  runtime: cursor
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:0036cfe688d91ae48d141ed08778d11f6932a7b48c2e033b8048a182feba1c35
-- kind: uri
-  target: mcp
-  value: serena
-  runtime: cursor
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:2a1c46b8fd87b99ad5114042f9d862dcec9f8f5022f6457d94fc61318ec28a36
 mcp_servers:
 - context7
 - github
 - google-drive
 - google-gmail
-- obsidian
-- serena
 mcp_configs:
   context7:
     name: context7
@@ -251,48 +195,22 @@ mcp_configs:
     transport: http
     registry: false
     url: https://gmailmcp.googleapis.com/mcp/v1
-  obsidian:
-    name: obsidian
-    transport: stdio
-    args:
-    - -y
-    - mcp-obsidian
-    - ${env:OBSIDIAN_VAULT_PATH}
-    registry: false
-    command: npx
-  serena:
-    name: serena
-    transport: stdio
-    args:
-    - --from
-    - git+https://github.com/oraios/serena
-    - serena-mcp-server
-    - --context
-    - ide-assistant
-    registry: false
-    command: uvx
 mcp_target_servers:
   claude:
   - context7
   - github
   - google-drive
   - google-gmail
-  - obsidian
-  - serena
   copilot:
   - context7
   - github
   - google-drive
   - google-gmail
-  - obsidian
-  - serena
   cursor:
   - context7
   - github
   - google-drive
   - google-gmail
-  - obsidian
-  - serena
 local_deployed_files:
 - .claude/rules/qiita.md
 - .cursor/rules/globals.mdc

@@ -26,26 +26,6 @@
     "google-gmail": {
       "type": "http",
       "url": "https://gmailmcp.googleapis.com/mcp/v1"
-    },
-    "serena": {
-      "type": "stdio",
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/oraios/serena",
-        "serena-mcp-server",
-        "--context",
-        "ide-assistant"
-      ]
-    },
-    "obsidian": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-obsidian",
-        "${OBSIDIAN_VAULT_PATH}"
-      ]
     }
   }
 }

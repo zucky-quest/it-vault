@@ -37,23 +37,5 @@ dependencies:
       registry: false
       transport: http
       url: https://gmailmcp.googleapis.com/mcp/v1
-    - name: serena
-      registry: false
-      transport: stdio
-      command: uvx
-      args:
-        - "--from"
-        - "git+https://github.com/oraios/serena"
-        - "serena-mcp-server"
-        - "--context"
-        - "ide-assistant"
-    - name: obsidian
-      registry: false
-      transport: stdio
-      command: npx
-      args:
-        - "-y"
-        - "mcp-obsidian"
-        - "${env:OBSIDIAN_VAULT_PATH}"
 includes: auto
 scripts: {}
