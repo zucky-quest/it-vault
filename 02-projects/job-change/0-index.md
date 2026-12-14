@@ -17,3 +17,4 @@
 - [[self-pr]] - 転職サイト用の自己PR文
 - [[interview-notes]] - 面接メモ・質問対策
 - [[02-projects/job-change/companies/0-index|companies]] - 企業ごとのメモ
+- [[]]
