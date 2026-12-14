@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-13T13:57:47.757213+00:00'
+generated_at: '2026-12-14T14:37:28.293412+00:00'
 apm_version: 0.40.1
 manifest_targets:
 - agent-skills
@@ -115,7 +115,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:da767f04340affb38dddcd7ef4cd217f2ebc2b96097ae31f25a7fddf64c9f597
+  content_hash: sha256:f0a3144bb50538f73b35446f5da5f1715bb305cfbb796bce53e9ece96f153274
 - kind: uri
   target: mcp
   value: google-gmail

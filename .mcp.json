@@ -20,8 +20,18 @@
       ]
     },
     "google-drive": {
-      "type": "http",
-      "url": "https://drivemcp.googleapis.com/mcp/v1"
+      "type": "stdio",
+      "command": "uvx",
+      "env": {
+        "GOOGLE_OAUTH_CLIENT_ID": "${GOOGLE_OAUTH_CLIENT_ID}",
+        "GOOGLE_OAUTH_CLIENT_SECRET": "${GOOGLE_OAUTH_CLIENT_SECRET}"
+      },
+      "args": [
+        "workspace-mcp",
+        "--single-user",
+        "--tools",
+        "drive"
+      ]
     },
     "google-gmail": {
       "type": "http",

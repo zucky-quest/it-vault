@@ -31,8 +31,15 @@ dependencies:
         - "@upstash/context7-mcp@latest"
     - name: google-drive
       registry: false
-      transport: http
-      url: https://drivemcp.googleapis.com/mcp/v1
+      transport: stdio
+      command: uvx
+      args:
+        - workspace-mcp
+        - --single-user
+        - --tools
+        - drive
+      env:
+        GOOGLE_OAUTH_CLIENT_ID: "${env:GOOGLE_OAUTH_CLIENT_ID}"
     - name: google-gmail
       registry: false
       transport: http
