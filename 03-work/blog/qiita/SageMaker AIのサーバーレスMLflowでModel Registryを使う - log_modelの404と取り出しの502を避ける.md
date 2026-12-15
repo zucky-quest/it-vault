@@ -1,9 +1,15 @@
 ---
-title: "SageMaker AI のサーバーレス MLflow で Model Registry を使う - log_model の 404 と、取り出しの 502 を避ける"
-emoji: "📦"
-type: "tech"
-topics: ["SageMaker", "MLflow", "MLOps", "AWS", "Python"]
+title: SageMaker AI のサーバーレス MLflow で Model Registry を使う - log_model の 404 と、取り出しの 502 を避ける
+emoji: 📦
+type: tech
+topics:
+  - SageMaker
+  - MLflow
+  - MLOps
+  - AWS
+  - Python
 published: false
+url: https://qiita.com/zucky-quest/items/6bf6ae9fb03d45b177d5
 ---
 ## TL;DR
 
