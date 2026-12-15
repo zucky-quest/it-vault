@@ -8,7 +8,7 @@ topics:
   - MLOps
   - AWS
   - Python
-published: false
+published: true
 url: https://qiita.com/zucky-quest/items/6bf6ae9fb03d45b177d5
 ---
 ## TL;DR

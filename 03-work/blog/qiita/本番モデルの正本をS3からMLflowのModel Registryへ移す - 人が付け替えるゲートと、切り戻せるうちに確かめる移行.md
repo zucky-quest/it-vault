@@ -8,7 +8,8 @@ topics:
   - SageMaker
   - AWS
   - 機械学習
-published: false
+published: true
+url: https://qiita.com/zucky-quest/items/cf127dbca978ce220b11
 ---
 ## TL;DR
 
