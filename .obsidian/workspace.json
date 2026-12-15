@@ -90,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -264,8 +264,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8ded28a8fb9a2dfc",
+  "active": "53210d0de69cb2c4",
   "lastOpenFiles": [
+    "02-projects/job-change/interview-notes/companies/ラクス.md",
     "02-projects/job-change/interview-notes/base.md",
     "03-work/blog/qiita/SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける.md",
     "03-work/blog/0-index.md",
@@ -280,7 +281,6 @@
     "01-journal/2026/12/12.md",
     "02-projects/job-change/interview-notes/companies/パーソルイノベーション.md",
     "02-projects/job-change/interview-notes/companies/GROWTH VERSE.md",
-    "02-projects/job-change/interview-notes/companies/ラクス.md",
     "02-projects/job-change/interview-notes/companies/KDDIアジャイル開発センター.md",
     "02-projects/job-change/interview-notes/companies",
     "02-projects/job-change/interview-notes",
