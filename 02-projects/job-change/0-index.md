@@ -15,6 +15,10 @@
 - [[career-history]] - 職務経歴・実績・技術スタック
 - [[resume-draft]] - 職務経歴書向けの本文
 - [[self-pr]] - 転職サイト用の自己PR文
-- [[interview-notes]] - 面接メモ・質問対策
+- [[interview-notes|面接対策トップ]] - 共通対策と会社別ページへの入口
+  - [[02-projects/job-change/interview-notes/base|共通ベース]] - 自己紹介・転職理由・実績・技術質問
+  - [[02-projects/job-change/interview-notes/companies/ラクス|ラクス]]
+  - [[02-projects/job-change/interview-notes/companies/KDDIアジャイル開発センター|KDDIアジャイル開発センター]]
+  - [[02-projects/job-change/interview-notes/companies/GROWTH VERSE|GROWTH VERSE]]
+  - [[02-projects/job-change/interview-notes/companies/パーソルイノベーション|パーソルイノベーション]]
 - [[02-projects/job-change/companies/0-index|companies]] - 企業ごとのメモ
-- [[]]
