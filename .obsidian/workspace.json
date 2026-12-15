@@ -90,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -264,10 +264,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "53210d0de69cb2c4",
+  "active": "8ded28a8fb9a2dfc",
   "lastOpenFiles": [
-    "02-projects/job-change/interview-notes/companies/ラクス.md",
     "02-projects/job-change/interview-notes/base.md",
+    "02-projects/job-change/interview-notes/companies/ラクス.md",
     "03-work/blog/qiita/SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける.md",
     "03-work/blog/0-index.md",
     "03-work/blog/qiita/本番モデルの正本をS3からMLflowのModel Registryへ移す - 人が付け替えるゲートと、切り戻せるうちに確かめる移行.md",
