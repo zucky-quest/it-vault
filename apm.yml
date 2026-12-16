@@ -40,6 +40,7 @@ dependencies:
         - drive
       env:
         GOOGLE_OAUTH_CLIENT_ID: "${env:GOOGLE_OAUTH_CLIENT_ID}"
+        GOOGLE_OAUTH_CLIENT_SECRET: "${env:GOOGLE_OAUTH_CLIENT_SECRET}"
     - name: google-gmail
       registry: false
       transport: http
