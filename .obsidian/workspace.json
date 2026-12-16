@@ -109,12 +109,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-work/blog/0-index.md",
+                "file": "03-work/blog/qiita/評価の入力を学習用データのS3の版で固定する - 14時間の抽出をやめ、本番学習を止めずにモデルを評価する.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0-index"
+              "title": "評価の入力を学習用データのS3の版で固定する - 14時間の抽出をやめ、本番学習を止めずにモデルを評価する"
             }
           }
         ],
@@ -294,13 +294,13 @@
   },
   "active": "28a069e14e0214e3",
   "lastOpenFiles": [
+    "03-work/blog/0-index.md",
     "03-work/blog/qiita/評価の入力を学習用データのS3の版で固定する - 14時間の抽出をやめ、本番学習を止めずにモデルを評価する.md",
     "02-projects/job-change/interview-notes/base.md",
     "02-projects/job-change/0-index.md",
     "01-journal/2026/12/16.md",
     "02-projects/job-change/interview-notes/companies/ラクス.md",
     "03-work/blog/qiita/SageMaker AIのサーバーレスMLflowでModel Registryを使う - log_modelの404と取り出しの502を避ける.md",
-    "03-work/blog/0-index.md",
     "03-work/blog/qiita/本番モデルの正本をS3からMLflowのModel Registryへ移す - 人が付け替えるゲートと、切り戻せるうちに確かめる移行.md",
     "03-work/blog/1-rule.md",
     "00-index/0-index.md",
