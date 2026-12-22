@@ -5,6 +5,7 @@
 ## 共通対策
 
 - [[02-projects/job-change/interview-notes/base|共通ベース]] - 自己紹介、転職理由、強み、経験エピソード、技術質問、逆質問
+- [Google Drive：面接対策・更新版補足（2026-12-17）](https://docs.google.com/document/d/1L0KAJMiqJZAyvW_h3FvDm7TIX22o5pTaH6sfiTiFPXQ/edit) - エージェントとのやり取りを残した原本を補足する更新版
 
 ## 会社別対策
 

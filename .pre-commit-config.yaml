@@ -3,7 +3,7 @@ repos:
     hooks:
       - id: betterleaks
         name: betterleaks
-        entry: betterleaks git . --pre-commit --staged --redact --no-banner --platform github --config .betterleaks.toml
+        entry: /bin/bash -c 'export PATH="$HOME/.local/bin:$PATH"; exec betterleaks git . --pre-commit --staged --redact --no-banner --platform github --config .betterleaks.toml'
         language: system
         pass_filenames: false
         always_run: true
