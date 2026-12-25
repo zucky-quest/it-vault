@@ -1,9 +1,14 @@
 ---
-title: "正例率が低いと、AUPRC の差の許容幅が効かない - 非劣性の判定を絶対値の幅で決めた落とし穴"
-emoji: "🕳️"
-type: "tech"
-topics: ["機械学習", "MLOps", "評価指標", "Python"]
-published: false
+title: 正例率が低いと、AUPRC の差の許容幅が効かない - 非劣性の判定を絶対値の幅で決めた落とし穴
+emoji: 🕳️
+type: tech
+topics:
+  - 機械学習
+  - MLOps
+  - 評価指標
+  - Python
+published: true
+url: https://qiita.com/zucky-quest/items/e1a5053954d811b6f932
 ---
 ## TL;DR
 
